@@ -1,0 +1,6 @@
+# Ignore Docker images
+*.tar
+
+# Ignore Terraform binaries
+.terraform/
+
